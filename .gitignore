@@ -1,0 +1,8 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+results/results.json
+docs/_build/
+runtime/
+Start.cmd
